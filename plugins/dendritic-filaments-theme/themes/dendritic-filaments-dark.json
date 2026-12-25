@@ -1,0 +1,57 @@
+{
+  "id": "dendritic-filaments-dark",
+  "label": "Dendritic Filaments",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D0E12",
+    "foreground": "#E5E2DA",
+    "primary": "#F3F0E8",
+    "primaryForeground": "#0D0E12",
+    "codeForeground": "#DCAE5A",
+    "sidebar": "#15171F",
+    "card": "#15171F",
+    "homeGlow": "#DCAE5A14",
+    "border": "#8092B31F",
+    "cardBorder": "#8092B329",
+    "link": "#DCAE5A",
+    "success": "#8EA88F",
+    "warning": "#E0993E",
+    "error": "#DF9C66",
+    "sidebarStrong": "#101218",
+    "cardStrong": "#191C26",
+    "borderStrong": "#8092B33B",
+    "cardBorderStrong": "#8092B34A"
+  },
+  "syntax": {
+    "comment": "#9499A6",
+    "punctuation": "#9499A6",
+    "property": "#7BB2BA",
+    "deleted": "#DF9C66",
+    "inserted": "#8EA88F",
+    "tag": "#7BB2BA",
+    "constant": "#DF9C66",
+    "number": "#DF9C66",
+    "string": "#8EA88F",
+    "attrName": "#DCAE5A",
+    "builtin": "#7BB2BA",
+    "operator": "#DCAE5A",
+    "variable": "#EAE6DF",
+    "attrValue": "#8EA88F",
+    "keyword": "#E0993E",
+    "function": "#DF9C66",
+    "className": "#F3F0E8",
+    "regex": "#7BB2BA"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

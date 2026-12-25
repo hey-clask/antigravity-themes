@@ -1,0 +1,13 @@
+{
+  "name": "dendritic-filaments-theme",
+  "displayName": "Dendritic Filaments",
+  "description": "Dual-mode generative fine-liner ink theme featuring a single dendritic tree that slowly grows from left to right over 90 minutes, fills its delicate canopy, fades into nothingness, and regrows.",
+  "logo": "assets/logo.svg",
+  "version": "1.2.0",
+  "author": {
+    "name": "Christian Lask",
+    "url": "https://github.com/hey-clask"
+  },
+  "homepage": "https://github.com/hey-clask/antigravity-themes/tree/main/plugins/dendritic-filaments-theme",
+  "repository": "https://github.com/hey-clask/antigravity-themes"
+}
