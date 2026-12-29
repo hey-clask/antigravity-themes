@@ -27,6 +27,25 @@ A dual-mode generative fine-liner ink theme. A single braided dendritic tree eme
 
 ---
 
+### <img src="./plugins/distant-oak-theme/assets/logo.svg" alt="" width="28" height="28" align="top" /> [Distant Oak](./plugins/distant-oak-theme) `v1.0.0`
+
+**Modes:** `Dark` · **Wallpapers:** Painterly hake-brush & Japanese fineliner SVG (`Home` & `Chat`)
+
+A serene dark theme painted on an uneven, hand-brushed ground of deep Prussian/midnight blue mixed with matte sumi charcoal. Across the low, distant horizon, a calm hilly grassland unfolds in delicate Japanese fineliner (`ペン画`) contour lines and wind-combed micro-strokes, crowned by a single majestic ancient oak far away in the right corner.
+
+| Home Mode (`#10151D` Brushed Indigo-Charcoal) | Chat Mode (Calmed Reading Column) |
+| :---: | :---: |
+| ![Distant Oak Home](./plugins/distant-oak-theme/assets/dark-home.svg) | ![Distant Oak Chat](./plugins/distant-oak-theme/assets/dark-chat.svg) |
+
+#### Highlights
+
+- **Painterly Brushed Indigo-Charcoal Ground:** Multi-layered wet-into-wet Prussian blue (`#102845`–`#214977`) and sumi charcoal (`#111317`–`#23262D`) flat-brush ribbons with anisotropic bristle displacement and dry-brush (*kasure*) striations—never a flat solid fill or smooth gradient.
+- **Japanese Fineliner Distant Landscape:** Six occluded horizon ridges rendered with multi-pass Micron contours, 3D topographic slope hatching, distant wind-rippled grass drift ribbons, and an asymmetric vaulted oak canopy with glimpsed crooked boughs.
+- **WCAG AAA/AA Palette & Strong Contrast:** Deep slate-indigo UI surfaces (`#131A24` / `#151D28`), moonlit bone-silver typography (`#E5E9F0`, `15.0:1` contrast), dedicated `*Strong` contrast overrides, and `>= 5.0:1` contrast across all 18 syntax tokens.
+- **Corner-Anchored & Reduced-Motion Friendly:** Uses `preserveAspectRatio="xMaxYMax slice"` to keep the far-away right-corner oak framed across window aspect ratios, and halts its subtle `24s` canopy breeze under `@media (prefers-reduced-motion: reduce)`.
+
+---
+
 ## Installation
 
 Each theme in [`plugins/`](./plugins) is an independent Antigravity plugin and can be installed on its own.
@@ -89,18 +108,27 @@ antigravity-themes/
 ├── LICENSE
 ├── README.md
 └── plugins/
-    └── dendritic-filaments-theme/
+    ├── dendritic-filaments-theme/
+    │   ├── plugin.json                         # Plugin manifest
+    │   ├── README.md                           # Theme-specific documentation
+    │   ├── assets/
+    │   │   ├── logo.svg                        # Split light/dark plugin icon
+    │   │   ├── light-home.svg                  # Light mode Home wallpaper (5400s cycle)
+    │   │   ├── light-chat.svg                  # Light mode Chat wallpaper (5400s cycle)
+    │   │   ├── dark-home.svg                   # Dark mode Home wallpaper (5400s cycle)
+    │   │   └── dark-chat.svg                   # Dark mode Chat wallpaper (5400s cycle)
+    │   └── themes/
+    │       ├── dendritic-filaments-light.json  # Light mode palette, syntax & wallpapers
+    │       └── dendritic-filaments-dark.json   # Dark mode palette, syntax & wallpapers
+    └── distant-oak-theme/
         ├── plugin.json                         # Plugin manifest
         ├── README.md                           # Theme-specific documentation
         ├── assets/
-        │   ├── logo.svg                        # Split light/dark plugin icon
-        │   ├── light-home.svg                  # Light mode Home wallpaper (5400s cycle)
-        │   ├── light-chat.svg                  # Light mode Chat wallpaper (5400s cycle)
-        │   ├── dark-home.svg                   # Dark mode Home wallpaper (5400s cycle)
-        │   └── dark-chat.svg                   # Dark mode Chat wallpaper (5400s cycle)
+        │   ├── logo.svg                        # Brushed ground & fineliner oak icon
+        │   ├── dark-home.svg                   # Dark mode Home wallpaper
+        │   └── dark-chat.svg                   # Dark mode Chat wallpaper
         └── themes/
-            ├── dendritic-filaments-light.json  # Light mode palette, syntax & wallpapers
-            └── dendritic-filaments-dark.json   # Dark mode palette, syntax & wallpapers
+            └── distant-oak-dark.json           # Dark mode palette, syntax & wallpapers
 ```
 
 ### Validating Themes
@@ -109,6 +137,7 @@ Before publishing changes or adding a new theme under `plugins/<theme-name>/`, r
 
 ```bash
 agy plugin validate --strict ./plugins/dendritic-filaments-theme
+agy plugin validate --strict ./plugins/distant-oak-theme
 ```
 
 ---
