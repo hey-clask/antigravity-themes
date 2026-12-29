@@ -1,0 +1,23 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "distant-oak-theme",
+  "displayName": "Distant Oak",
+  "description": "Dark UI theme on a painterly brushed indigo-charcoal ground with a Japanese fineliner landscape of calm distant hills and a solitary oak.",
+  "logo": "assets/logo.svg",
+  "version": "1.0.0",
+  "author": {
+    "name": "Christian Lask",
+    "url": "https://github.com/hey-clask"
+  },
+  "homepage": "https://github.com/hey-clask/antigravity-themes/tree/main/plugins/distant-oak-theme",
+  "repository": "https://github.com/hey-clask/antigravity-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "dark-theme",
+    "fineliner",
+    "japanese-ink",
+    "landscape",
+    "wallpaper"
+  ]
+}
